@@ -1,0 +1,117 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<style>
+.bg{background:radial-gradient(900px 700px at 85% 8%,#162D34 0%,rgba(22,45,52,0) 70%),radial-gradient(800px 700px at 10% 95%,rgba(78,30,92,.55) 0%,rgba(78,30,92,0) 70%),#0B1218}
+.collab{position:absolute;top:92px;right:80px;display:flex;align-items:center;gap:18px;font-weight:600;font-size:30px;color:#A9B1B8}
+.collab img{height:62px;background:#F7F1DB;border-radius:14px;padding:8px 14px}
+.title{position:absolute;top:300px;right:80px;left:80px}
+.stage{position:absolute;top:820px;left:0;right:0;height:640px}
+.item{position:absolute;top:0;width:420px;text-align:center}
+.item .lab{font-weight:600;font-size:40px;color:#A9B1B8;margin-top:18px}
+.price{display:inline-block;margin-top:26px;background:#fff;color:#0B1218;font-weight:800;font-size:64px;border-radius:22px;padding:10px 40px;min-width:220px}
+.gold{color:#D2AF6E}
+.chip{position:absolute;background:#499FA8;color:#0B1218;font-weight:800;font-size:36px;padding:14px 28px;border-radius:999px;white-space:nowrap}
+.big{font-weight:800;font-size:300px;line-height:1;color:#499FA8}
+.endlogos{position:absolute;top:430px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:40px}
+.panel{background:#F7F1DB;border-radius:30px;padding:26px 36px}
+.panel img{width:340px;display:block}
+.x{font-weight:800;font-size:70px;color:#A9B1B8}
+</style></head><body>
+<div class="bg"></div><div class="grid"></div>
+<img class="logo" src="assets/nmd-logo-light.png">
+<div class="collab"><span>بالتعاون مع ريتال بوكس</span></div>
+<div class="studio">NMD Studio</div>
+
+<!-- shared stage: bag + box -->
+<div class="stage" id="stage">
+  <div class="item" id="bag" style="left:90px">
+    <svg width="360" height="420" viewBox="0 0 360 420">
+      <path d="M120 70 Q120 10 180 10 Q240 10 240 70" fill="none" stroke="#3a4650" stroke-width="16" stroke-linecap="round"/>
+      <path d="M40 80 L320 80 L345 410 L15 410 Z" fill="#26313a" stroke="#3a4650" stroke-width="5"/>
+      <path d="M70 120 L90 380 M290 120 L270 380 M180 110 L180 395" stroke="#33404a" stroke-width="4"/>
+      <ellipse cx="180" cy="250" rx="110" ry="62" fill="#E2B76A"/>
+      <path d="M78 236 Q180 186 282 236" stroke="#7FB04A" stroke-width="22" fill="none" stroke-linecap="round"/>
+      <circle cx="140" cy="262" r="20" fill="#7A4A22"/><circle cx="182" cy="268" r="20" fill="#7A4A22"/><circle cx="224" cy="262" r="20" fill="#7A4A22"/>
+    </svg>
+    <div class="lab">كيس نايلون</div>
+    <div><span class="price" id="p1">? <span class="num">₪</span></span></div>
+  </div>
+  <div class="item" id="box" style="right:90px">
+    <svg width="380" height="420" viewBox="0 0 380 420">
+      <path d="M30 120 L300 120 L300 410 L30 410 Z" fill="#F2E3C2"/>
+      <path d="M30 120 L90 60 L360 60 L300 120 Z" fill="#FAF1DC"/>
+      <path d="M300 120 L360 60 L360 350 L300 410 Z" fill="#D9C59C"/>
+      <rect x="30" y="340" width="270" height="26" fill="#4E1E5C"/>
+      <circle cx="165" cy="235" r="78" fill="#4E1E5C"/>
+      <circle cx="165" cy="235" r="66" fill="none" stroke="#D2AF6E" stroke-width="4"/>
+      <text x="165" y="250" text-anchor="middle" font-family="Alexandria" font-weight="800" font-size="30" fill="#FAF4E4">مطعمك</text>
+    </svg>
+    <div class="lab">علبة بهوية</div>
+    <div><span class="price" id="p2">? <span class="num">₪</span></span></div>
+  </div>
+  <div class="chip" id="chip1" style="right:120px;top:-60px">بتنصوّر</div>
+  <div class="chip" id="chip2" style="right:300px;top:20px">@مطعمك</div>
+</div>
+
+<!-- A: hook -->
+<div class="scene" id="A"><div class="title">
+  <div class="h1">نفس الساندويش.</div>
+  <div class="h1 t" id="A2">بالضبط.</div>
+  <div class="sub" style="margin-top:24px">نفس الخبز، نفس الفلافل، ولا لقمة زيادة.</div>
+</div></div>
+<!-- B: question -->
+<div class="scene" id="B"><div class="title">
+  <div class="h1">قديش بتدفع<br>على <span class="t">كل واحد</span>؟</div>
+  <div class="sub" style="margin-top:24px">اكتب الرقمين بالتعليقات ↓</div>
+</div></div>
+<!-- C: insight -->
+<div class="scene" id="C"><div class="title">
+  <div class="h1">الأكل نفسه.<br>بس <span class="t">العلبة</span> بتنصوّر.</div>
+  <div class="sub" style="margin-top:24px">والصورة بتوصل لناس ما بيعرفوا محلك.</div>
+</div></div>
+<!-- D: no-number variant -->
+<div class="scene" id="D">
+  <div class="title"><span class="tag">الخلاصة</span></div>
+  <div class="abs" style="top:620px;right:80px;left:80px">
+    <div class="h1" style="font-size:84px">الكيس بيوصل الأكل.</div>
+    <div class="h1 t" style="font-size:84px;margin-top:30px">العلبة بتوصل اسمك.</div>
+    <div class="sub" style="margin-top:50px">كل صورة لعلبتك = إعلان ما دفعت عليه.</div>
+  </div>
+</div>
+<!-- E: end card -->
+<div class="scene" id="E">
+  <div class="endlogos"><div class="panel"><img src="assets/retal-logo.png"></div></div>
+  <div class="abs" style="top:780px;left:80px;right:80px;text-align:center">
+    <div class="h1" style="font-size:80px">ريتال بتبني <span class="gold">العلبة</span>.<br>NMD بتجيب <span class="t">الزبون</span>.</div>
+    <div style="margin-top:80px"><span class="btn">ابعت «فحص» على الواتساب</span></div>
+    <div class="sub" style="margin-top:34px">فحص مجاني 15 دقيقة</div>
+    <div class="sub" style="margin-top:80px;font-size:34px">بنجيب زباين، مش لايكات.</div>
+  </div>
+</div>
+
+<script src="lib.js"></script>
+<script>
+const S=[['A',0,3.5],['B',3.5,7],['C',7,10.5],['D',10.5,15],['E',15,20]];
+function scene(id,a,b,t){const k=Math.min(lin(t,a,a+.35),1-lin(t,b-.25,b));const el=$('#'+id);el.style.opacity=k;el.style.transform=`translateY(${(1-eo(lin(t,a,a+.5)))*40}px)`;}
+window.render=async function(t){
+  for(const s of S)scene(s[0],s[1],s[2],t);
+  // stage visible A-C
+  const st=$('#stage');const sk=t<10.5?Math.min(lin(t,0,.3),1-lin(t,10.25,10.5)):0;st.style.opacity=sk;
+  // A: items slide in, title2 pops
+  const a1=eo(lin(t,0,.6));set('#bag',{tf:`translateX(${(1-a1)*-200}px)`});set('#box',{tf:`translateX(${(1-a1)*200}px)`});
+  set('#A2',{o:lin(t,.9,1.2),tf:`scale(${mix(1.3,1,eo(lin(t,.9,1.3)))})`,transformOrigin:'right center'});
+  // prices: visible in B
+  const pv=t>=3.5&&t<7?1:0;const pp=back(lin(t,3.9,4.3)),pq=back(lin(t,4.3,4.7));
+  set('#p1',{o:pv,tf:`scale(${pp})`});set('#p2',{o:pv,tf:`scale(${pq})`});
+  // question marks wobble
+  // C: bag dims, box glows + chips
+  const c=lin(t,7.2,7.8);set('#bag',{o:t>=7?mix(1,.35,c):1});
+  const bx=$('#box');bx.style.filter=t>=7?`drop-shadow(0 0 ${60*c}px rgba(73,159,168,${.7*c}))`:'none';
+  bx.style.transform=`translateX(${(1-a1)*200}px) scale(${t>=7?mix(1,1.08,eo(c)):1})`;
+  set('#chip1',{o:t>=7&&t<10.5?1:0,tf:`scale(${back(lin(t,7.8,8.2))})`});
+  set('#chip2',{o:t>=7&&t<10.5?1:0,tf:`scale(${back(lin(t,8.5,8.9))})`});
+  // D: counter
+  
+};
+window.ready=true;
+</script></body></html>
