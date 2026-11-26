@@ -1,0 +1,93 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<style>
+.hook{position:absolute;top:250px;right:80px;left:80px}
+.folder{position:absolute;left:110px;width:860px;height:1000px;top:700px;perspective:2200px}
+.back{position:absolute;inset:0;background:#C9A465;border-radius:18px 18px 22px 22px;box-shadow:0 40px 80px rgba(0,0,0,.5)}
+.tabk{position:absolute;top:-56px;right:60px;width:300px;height:70px;background:#C9A465;border-radius:18px 18px 0 0}
+.paper{position:absolute;left:40px;right:40px;top:40px;bottom:30px;background:#F4EFE4;border-radius:8px;color:#1B232A;padding:60px 60px;direction:rtl}
+.front{position:absolute;inset:0;background:linear-gradient(#D8B678,#CFAC6C);border-radius:18px;transform-origin:50% 0%;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.front .lbl{background:#F4EFE4;color:#1B232A;font-weight:800;font-size:84px;padding:30px 70px;border-radius:10px;border:4px solid #1B232A}
+.front .lbl2{margin-top:30px;color:#3b2d14;font-weight:600;font-size:38px}
+.row{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px dashed #c9c0ad;padding:26px 0;font-size:40px}
+.row .k{color:#6b6556;font-weight:500;white-space:nowrap;margin-left:30px}
+.row .v{font-weight:800}
+.ptitle{font-weight:800;font-size:54px;margin-bottom:20px;display:flex;justify-content:space-between;align-items:center}
+.ptitle small{font-size:30px;color:#6b6556;font-weight:600}
+.stamp{position:absolute;border:8px solid #E5484D;color:#E5484D;font-weight:800;border-radius:16px;padding:14px 34px;text-align:center}
+.ev{position:absolute;right:80px;left:80px;background:#F4EFE4;color:#1B232A;border-radius:14px;padding:40px 50px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.ev .n{display:inline-block;background:#1B232A;color:#F4EFE4;font-weight:800;font-size:30px;padding:8px 22px;border-radius:999px;margin-bottom:16px}
+.ev .tx{font-weight:800;font-size:52px;line-height:1.35}
+.ev .tx2{font-weight:500;font-size:34px;color:#6b6556;margin-top:10px}
+.clip{position:absolute;top:-34px;left:60px;width:40px;height:100px;border:7px solid #A9B1B8;border-radius:20px}
+</style></head><body>
+<div class="bg"></div><div class="grid"></div>
+<img class="logo" src="assets/nmd-logo-light.png">
+<div class="abs" style="top:96px;right:80px;font-weight:600;font-size:30px;color:#499FA8" id="slide">ملفات NMD</div>
+<div class="studio">NMD Studio</div>
+
+<!-- A+B: hook + folder -->
+<div class="scene" id="A">
+  <div class="hook">
+    <span class="tag">ملف 001 · قضية مغلقة</span>
+    <div class="h1" style="margin-top:30px"><span class="t"><span class="num">98</span> محادثة</span><br>بـ<span class="num">60</span> ₪</div>
+  </div>
+  <div class="folder" id="folder">
+    <div class="back"></div><div class="tabk"></div>
+    <div class="paper" id="paper">
+      <div class="ptitle"><span>ملف 001</span><small>NMD · تقرير نتيجة</small></div>
+      <div class="row" id="r1"><span class="k">الزبون</span><span class="v">المحامي نعمان عبدالله</span></div>
+      <div class="row" id="r2"><span class="k">نوع الحملة</span><span class="v">رسائل واتساب</span></div>
+      <div class="row" id="r3"><span class="k">الميزانية</span><span class="v"><span class="num">60</span> ₪</span></div>
+      <div class="row" id="r4"><span class="k">الفترة</span><span class="v"><span class="num">15–18/11/2026</span></span></div>
+      <div class="row" id="r5" style="border:none"><span class="k">النتيجة</span><span class="v" style="color:#2f7f88;font-size:46px;white-space:nowrap"><span class="num">98</span> محادثة واتساب</span></div>
+    </div>
+    <div class="front" id="front"><div class="lbl">ملف <span class="num">001</span></div><div class="lbl2">سرّي · نتائج زبون</div></div>
+  </div>
+</div>
+
+<!-- C: evidence -->
+<div class="scene" id="C">
+  <div class="hook"><span class="tag">الأدلة</span>
+    <div class="h1" style="margin-top:30px;font-size:84px">كيف صارت <span class="num t">60</span> ₪<br><span class="num t">98</span> محادثة؟</div></div>
+  <div class="ev" id="e1" style="top:760px"><div class="clip"></div><div class="n">دليل 1</div><div class="tx">الهدف: محادثة، مش لايك.</div><div class="tx2">الحملة انبنت على رسائل واتساب من أول يوم.</div></div>
+  <div class="ev" id="e2" style="top:1090px"><div class="clip"></div><div class="n">دليل 2</div><div class="tx">ميزانية صغيرة، مدة قصيرة.</div><div class="tx2">تجربة قبل ما تكبّر الصرف.</div></div>
+  <div class="ev" id="e3" style="top:1420px"><div class="clip"></div><div class="n">دليل 3</div><div class="tx">عدّينا محادثات، مش مشاهدات.</div><div class="tx2">الرقم اللي بيهمّ هو مين بعتلك.</div></div>
+</div>
+
+<!-- D: verdict -->
+<div class="scene" id="D">
+  <div class="hook"><span class="tag">الحكم</span></div>
+  <div class="abs" style="top:560px;right:80px;left:80px">
+    <div class="h1" style="font-size:72px">عند أغلب المصالح،<br><span style="color:#A9B1B8">المشكلة مش بالميزانية.</span></div>
+    <div class="h1 t" style="font-size:72px;margin-top:40px">المشكلة بهدف الحملة.</div>
+  </div>
+  <div class="stamp" id="stamp" style="top:1330px;left:300px;font-size:60px">قضية مغلقة ✓</div>
+</div>
+
+<!-- E: end -->
+<div class="scene" id="E">
+  <div class="abs" style="top:560px;left:80px;right:80px;text-align:center">
+    <div class="h1" style="font-size:88px">بدّك نفتح<br><span class="t">ملف لمصلحتك</span>؟</div>
+    <div class="sub" style="margin-top:40px">15 دقيقة، مجانًا</div>
+    <div style="margin-top:80px"><span class="btn">ابعت «فحص» على الواتساب</span></div>
+    <div class="sub" style="margin-top:110px;font-size:34px">بنجيب زباين، مش لايكات.</div>
+  </div>
+</div>
+
+<script src="lib.js"></script>
+<script>
+const S=[['A',0,8],['C',8,15],['D',15,18.5],['E',18.5,22]];
+function scene(id,a,b,t){const k=Math.min(a===0?1:lin(t,a,a+.35),1-lin(t,b-.25,b));const el=$('#'+id);el.style.opacity=k;}
+window.render=async function(t){
+  for(const s of S)scene(s[0],s[1],s[2],t);
+  // folder slides up a bit, then opens at 2.2s
+  const op=eio(lin(t,2.2,3.4));
+  set('#front',{tf:`rotateX(${op*-178}deg)`,o:1-lin(op,.25,.45)});
+  set('#folder',{tf:`translateY(${(1-eo(lin(t,0,.5)))*300 - op*80}px)`});
+  for(let i=1;i<=5;i++){const k=eo(lin(t,3.4+i*.55,3.8+i*.55));set('#r'+i,{o:k,tf:`translateX(${(1-k)*-40}px)`});}
+  for(let i=1;i<=3;i++){const k=eo(lin(t,9+i*1.4,9.5+i*1.4));set('#e'+i,{o:k,tf:`translateY(${(1-k)*80}px) rotate(${(i%2?-1:1)*(1-k)*4}deg)`});}
+  const s=lin(t,16.3,16.6);set('#stamp',{o:s>0?1:0,tf:`rotate(-8deg) scale(${mix(2.2,1,eo(s))})`});
+};
+window.ready=true;
+</script></body></html>

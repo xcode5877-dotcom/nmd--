@@ -1,0 +1,18 @@
+@font-face{font-family:Alexandria;font-weight:800;src:url("assets/Alexandria-ExtraBold.ttf")}
+@font-face{font-family:Alexandria;font-weight:600;src:url("assets/Alexandria-SemiBold.ttf")}
+@font-face{font-family:Alexandria;font-weight:500;src:url("assets/Alexandria-Medium.ttf")}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0B1218}
+body{direction:rtl;font-family:Alexandria,sans-serif;color:#fff;position:relative;-webkit-font-smoothing:antialiased}
+.abs{position:absolute}
+.num{font-feature-settings:"tnum";direction:ltr;unicode-bidi:isolate;display:inline-block}
+.bg{position:absolute;inset:0;background:radial-gradient(900px 700px at 85% 8%,#162D34 0%,rgba(22,45,52,0) 70%),#0B1218}
+.grid{position:absolute;inset:0;opacity:.06;background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:90px 90px}
+.logo{position:absolute;top:84px;left:80px;width:190px}
+.studio{position:absolute;bottom:90px;right:80px;font-weight:500;font-size:30px;color:#A9B1B8}
+.scene{position:absolute;inset:0;opacity:0}
+.tag{display:inline-block;padding:12px 30px;border-radius:999px;border:2px solid #499FA8;color:#499FA8;font-weight:600;font-size:34px}
+.h1{font-weight:800;font-size:96px;line-height:1.18}
+.t{color:#499FA8}
+.sub{font-weight:500;font-size:42px;color:#A9B1B8;line-height:1.5}
+.btn{display:inline-block;background:#499FA8;color:#0B1218;font-weight:800;font-size:46px;padding:30px 56px;border-radius:999px}
